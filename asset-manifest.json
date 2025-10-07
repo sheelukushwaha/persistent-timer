@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/persistent-timer/static/css/main.933be525.css",
+    "main.js": "/persistent-timer/static/js/main.28d1319b.js",
+    "static/js/453.a4680d8d.chunk.js": "/persistent-timer/static/js/453.a4680d8d.chunk.js",
+    "index.html": "/persistent-timer/index.html",
+    "main.933be525.css.map": "/persistent-timer/static/css/main.933be525.css.map",
+    "main.28d1319b.js.map": "/persistent-timer/static/js/main.28d1319b.js.map",
+    "453.a4680d8d.chunk.js.map": "/persistent-timer/static/js/453.a4680d8d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.933be525.css",
+    "static/js/main.28d1319b.js"
+  ]
+}
